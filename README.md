@@ -161,17 +161,3 @@ database/
 | `port 8080 already in use` | Outro programa usa a porta 8080: feche-o ou troque `BASE_URI` em `Main.java` e `API_URL` em `src/utils/api.ts` |
 
 ---
-
-## Integrantes
-
-Projeto desenvolvido em grupo para o Challenge FIAP 2025 (Engenharia de Software, 2º ano):
-
-| Integrante |
-|---|
-| Alexandre Silva de Faria |
-| Arthur Tavares Arraes |
-| Luiz Guilherme Pereira |
-| Vinicius Monteiro Pina |
-| Vitor Calandrim Lima |
-
-🎥 **Vídeo do pitch:** https://youtu.be/swujzsGfqbE
